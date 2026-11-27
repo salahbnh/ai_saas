@@ -52,10 +52,8 @@ const values = [
 ];
 
 const stats = [
-  { value: "50K+", label: "Active Users" },
-  { value: "10M+", label: "AI Generations" },
   { value: "8", label: "AI Tools" },
-  { value: "99.9%", label: "Uptime" },
+  { value: "Demo", label: "Portfolio project" },
 ];
 
 const team = [
@@ -302,11 +300,11 @@ export function AboutPageClient() {
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent" />
             <div className="relative px-8 py-14 text-center md:px-16">
               <h2 className="font-heading text-2xl font-bold text-white sm:text-3xl">
-                Join 50,000+ creators using NexusAI
+                Try every NexusAI tool
               </h2>
               <p className="mx-auto mt-3 max-w-md text-white/80">
-                Start free, no credit card required. See why teams and creators
-                love NexusAI.
+                Start free, no credit card required. This is a portfolio demo
+                built by Salah Bounouh.
               </p>
               <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
                 <Link href="/sign-up">

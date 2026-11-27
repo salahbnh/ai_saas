@@ -116,7 +116,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} NexusAI. All rights reserved.
+            &copy; {new Date().getFullYear()} NexusAI, a portfolio demo by Salah Bounouh. The company, team, testimonials and numbers are fictional.
           </p>
           <p className="text-sm text-muted-foreground">
             Powered by AI. Built for creators.

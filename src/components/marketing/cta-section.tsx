@@ -57,7 +57,7 @@ export function CtaSection() {
               Ready to Create with AI?
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-lg text-white/80">
-              Join 50,000+ creators using NexusAI to produce content 10x faster.
+              Text, images, code, voice and video tools in one workspace.
               Start free, no credit card required.
             </p>
 

@@ -9,10 +9,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const stats = [
-  { value: 50000, suffix: "+", label: "Active Users", format: true },
-  { value: 10000000, suffix: "+", label: "Generations", format: true },
   { value: 8, suffix: "", label: "AI Tools", format: false },
-  { value: 99.9, suffix: "%", label: "Uptime", format: false },
 ];
 
 function AnimatedCounter({
@@ -113,7 +110,7 @@ export function HeroSection() {
               <Sparkles className="h-3 w-3 text-primary" />
             </span>
             <span className="text-muted-foreground">
-              Now with <span className="font-semibold text-foreground">AI Video Generation</span>
+              <span className="font-semibold text-foreground">Portfolio demo project</span> by Salah Bounouh
             </span>
             <ArrowRight className="h-3 w-3 text-muted-foreground" />
           </motion.div>
@@ -193,10 +190,10 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mt-16 grid grid-cols-2 gap-4 sm:grid-cols-4"
+            className="mt-16 flex justify-center"
           >
             {stats.map((stat) => (
-              <div key={stat.label} className="rounded-xl border border-white/10 bg-background/40 px-4 py-4 text-center backdrop-blur-md">
+              <div key={stat.label} className="min-w-[160px] rounded-xl border border-white/10 bg-background/40 px-4 py-4 text-center backdrop-blur-md">
                 <div className="font-heading text-2xl font-bold md:text-3xl">
                   <AnimatedCounter
                     value={stat.value}
